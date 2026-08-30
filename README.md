@@ -1,2 +1,8 @@
-# sg-240k-software-jobs
-Fresh-start tracker of Singapore software-engineering roles whose reported cash range can exceed S$240,000
+# Singapore S$240k+ software engineering tracker
+
+Fresh-start public dataset and site. No historical tracker records were imported.
+
+- Qualifying roles: software / platform / infrastructure / backend / frontend / mobile / security / reliability / distributed systems / engineering management / internal AI infra.
+- Cash-only range whose **upper bound exceeds S$240,000** a year.
+- Sources: MyCareersFuture plus official company listings.
+- Open `index.html` or GitHub Pages on `main`.
